@@ -51,9 +51,9 @@ add_shortcode( 'spt_language_switcher', 'spt_render_language_dropdown' );
 add_filter( 'the_title','spt_maybe_translate_title',10,2);
 
 
-add_filter( 'the_content', 'spt_maybe_translate_content',5 );   // priority 10 - swaps the text
+add_filter( 'the_content', 'spt_maybe_translate_content',5 );
 
-add_filter( 'the_content', function ( $content ) {            // priority 5 - prepends the switcher
+add_filter( 'the_content', function ( $content ) {
     if ( ! is_singular( 'post' ) || ! in_the_loop() || ! is_main_query() ) return $content;
     return spt_render_language_dropdown() . $content;
 }, 10 );
