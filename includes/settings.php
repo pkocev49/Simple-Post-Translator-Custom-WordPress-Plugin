@@ -28,7 +28,7 @@ function spt_settings_page(){
             <table class="form-table">
                 <tr>
                     <th><label for="spt_api_key">Google Translate API Key</label></th>
-                    <td><input type="text" id="spt_api_key" name="spt_api_key" value="<?php echo esc_attr( get_option( 'spt_api_key' ) ); ?>" class="regular-text"></td>
+                    <td><input type="password" id="spt_api_key" name="spt_api_key" value="<?php echo esc_attr( get_option( 'spt_api_key' ) ); ?>" class="regular-text" autocomplete="off"></td>
                 </tr>
                 <tr>
                     <th>Languages to offer</th>
